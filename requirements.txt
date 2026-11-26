@@ -1,8 +1,8 @@
-pandas
+pandas==2.2.3
 numpy==1.26.4
-joblib
+joblib==1.2.0
 phik==0.12.5
-matplotlib
+matplotlib==3.8.0
 scikit-learn==1.5.2
 seaborn==0.13.2
 streamlit==1.65.0
