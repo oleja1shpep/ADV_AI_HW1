@@ -1,0 +1,8 @@
+pandas
+numpy==1.26.4
+joblib
+phik==0.12.5
+matplotlib
+scikit-learn==1.5.2
+seaborn==0.13.2
+streamlit==1.65.0
