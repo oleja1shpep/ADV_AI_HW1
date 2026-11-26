@@ -271,9 +271,9 @@ def correlation_and_hist_plot_block():
 @st.fragment
 def prediction_block():
     st.header("Прогноз по файлу")
-    uploaded = st.file_uploader("CSV с клиентами", type="csv")  # пока файла нет – None
+    uploaded = st.file_uploader("CSV с данными авто", type="csv")  # пока файла нет – None
     if uploaded is None:
-        st.info("Загрузите CSV с теми же колонками, что ждут признаки модели.")
+        st.info("Загрузите CSV с теми же колонками, что ждёт модель.")
     else:
         df = pd.read_csv(uploaded)
         missing = [column for column in FEATURES if column not in df.columns]
