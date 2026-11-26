@@ -271,6 +271,8 @@ def correlation_and_hist_plot_block():
 @st.fragment
 def prediction_block():
     st.header("Прогноз по файлу")
+    st.warning("!!! Пропуски (NaN) в категориальных признаках НЕ поддерживаются !!!")
+
     uploaded = st.file_uploader("CSV с данными авто", type="csv")  # пока файла нет – None
     if uploaded is None:
         st.info("Загрузите CSV с теми же колонками, что ждёт модель.")
